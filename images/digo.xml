@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="digo.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="walk0000" x="0" y="591" width="241" height="659" frameX="-74" frameY="-95" frameWidth="369" frameHeight="756"/>
+	<SubTexture name="idle0000" x="0" y="0" width="449" height="591" frameX="-12" frameY="-9" frameWidth="489" frameHeight="616"/>
+</TextureAtlas>
